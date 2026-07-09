@@ -1,0 +1,12 @@
+#pragma once
+
+#include "CoreMinimal.h"
+#include "GameFramework/DamageType.h"
+#include "MA_LightDamageType.generated.h"
+
+/** 빛 속성 피해를 식별하기 위한 DamageType. */
+UCLASS(BlueprintType)
+class MOCHIADVANTURE_API UMA_LightDamageType : public UDamageType
+{
+	GENERATED_BODY()
+};

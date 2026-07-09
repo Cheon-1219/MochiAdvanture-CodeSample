@@ -1,0 +1,36 @@
+# Unreal generated files
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+Build/
+
+# Unreal project files generated locally
+*.sln
+*.suo
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+*.xcodeproj
+*.xcworkspace
+
+# IDE files
+.vs/
+.idea/
+
+# Assets are intentionally excluded from this portfolio sample.
+Content/
+
+# Compiled output
+*.dll
+*.exe
+*.lib
+*.obj
+*.pdb
+*.so
+*.dylib
+*.app
+
+# User-specific settings
+*.DotSettings.user
